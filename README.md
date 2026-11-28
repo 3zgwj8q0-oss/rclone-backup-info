@@ -1,1 +1,1 @@
-# rclone-backup-info
+Public info pages for a private, single-user backup tool.
